@@ -38,8 +38,10 @@ so they **need to be copied manually** to use them.
 
 ### .gitignore
 
-Provides common ignore patterns for user specific files like secrets, notes, editor configs, 
-and anything related to Typescript-based Infrastructure as Code.
+Provides common ignore patterns in two parts:
+- user related files: secrets, env tool state (direnv, devenv), personal notes, editor configs and local LLM config
+- common things based on ecosystem: output, logs and coverage,
+  plus NodeJS / Typescript-based Infrastructure as Code and Python
 
 you can download it to a project/repository:
 ```bash
